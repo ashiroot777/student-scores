@@ -3,7 +3,7 @@ import os
 import matplotlib.pyplot as plt
 
 
-# ---------------- ADD STUDENT ----------------
+# adding student
 
 def add_student():
     filename = input("Enter file name (without .csv): ").strip()
@@ -37,7 +37,7 @@ def add_student():
     print("Student data saved successfully!")
 
 
-# ---------------- CALCULATIONS ----------------
+# statistic calculations
 
 def calc_avg(user_filename):
     d = {}
@@ -88,7 +88,7 @@ def below_avg(d):
     return {student: d[student] for student in d if d[student] < avg}
 
 
-# ---------------- TOTAL MARKS ----------------
+# total marks calculation for graph
 
 def calc_total_marks(user_filename):
     totals = []
@@ -106,7 +106,7 @@ def calc_total_marks(user_filename):
     return totals
 
 
-# ---------------- GRAPH ----------------
+# graph using matplotlib
 
 def plot_students_vs_total(user_filename):
     totals = calc_total_marks(user_filename)
